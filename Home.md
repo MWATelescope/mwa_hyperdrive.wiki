@@ -4,9 +4,9 @@ This wiki acts as the official documentation for `mwa_hyperdrive`. If informatio
 
 ## Usage
 
-* Calibration
-* Sky-model source list utilities
+* [[Calibration|Calibration-usage]]
 
 ## Data formats
 
+* [[Sky-model source lists|Source-lists]]
 * [[Calibration solutions|Calibration-solutions]]
